@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { StyleSheet, Text, View } from "react-native";
 import { Canvas, Path } from "@shopify/react-native-skia";
 
-import { colors } from "../theme";
+import { paddockColors } from "../theme/paddockTheme";
 import { buildPaddockPaths } from "./buildPaddockPaths";
 import type { PaddockStall } from "./paddockTypes";
 
@@ -34,13 +34,13 @@ export function PaddockDoors({ stalls }: Props) {
       >
         {size.width > 0 && size.height > 0 ? (
           <Canvas style={{ width: size.width, height: size.height }}>
-            <Path path={paths.roof} color={colors.navy} style="fill" />
-            <Path path={paths.voidFill} color={colors.opening} style="fill" />
-            <Path path={paths.slab} color={colors.navy} style="fill" />
-            <Path path={paths.seam} color={colors.field} style="fill" />
-            <Path path={paths.frame} color={colors.navy} style="fill" />
-            <Path path={paths.latch} color={colors.teal} style="fill" />
-            <Path path={paths.rail} color={colors.navy} style="fill" />
+            <Path path={paths.roof} color={paddockColors.navy} style="fill" />
+            <Path path={paths.voidFill} color={paddockColors.opening} style="fill" />
+            <Path path={paths.slab} color={paddockColors.navy} style="fill" />
+            <Path path={paths.seam} color={paddockColors.field} style="fill" />
+            <Path path={paths.frame} color={paddockColors.navy} style="fill" />
+            <Path path={paths.latch} color={paddockColors.teal} style="fill" />
+            <Path path={paths.rail} color={paddockColors.navy} style="fill" />
           </Canvas>
         ) : null}
       </View>
@@ -79,12 +79,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   captionLabel: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 13,
     fontWeight: "700",
   },
   captionState: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 12,
     marginTop: 1,
   },

@@ -5,8 +5,8 @@ import { PaddockStallProvider } from "../paddock/usePaddockStall";
 import { PaddockPageScreen } from "../screens/PaddockPageScreen";
 import { PaddockRailScreen } from "../screens/PaddockRailScreen";
 import { StallListScreen } from "../screens/StallListScreen";
-import { colors } from "../theme";
-import type { PaddockStackParamList } from "./types";
+import { paddockColors } from "../theme/paddockTheme";
+import type { PaddockStackParamList } from "./paddockTypes";
 
 const Stack = createNativeStackNavigator<PaddockStackParamList>();
 
@@ -14,12 +14,12 @@ const navTheme: Theme = {
   ...DefaultTheme,
   colors: {
     ...DefaultTheme.colors,
-    background: colors.field,
-    card: colors.field,
-    text: colors.navy,
-    primary: colors.navy,
-    border: colors.field,
-    notification: colors.teal,
+    background: paddockColors.field,
+    card: paddockColors.field,
+    text: paddockColors.navy,
+    primary: paddockColors.navy,
+    border: paddockColors.field,
+    notification: paddockColors.teal,
   },
 };
 
@@ -31,7 +31,7 @@ export function PaddockNavigator() {
           initialRouteName="Rail"
           screenOptions={{
             headerShown: false,
-            contentStyle: { backgroundColor: colors.field },
+            contentStyle: { backgroundColor: paddockColors.field },
           }}
         >
           <Stack.Screen name="Rail" component={PaddockRailScreen} />

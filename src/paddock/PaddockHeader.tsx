@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { colors } from "../theme";
+import { paddockColors } from "../theme/paddockTheme";
 
 type Props = {
   title: string;
@@ -56,7 +56,7 @@ const styles = StyleSheet.create({
     alignItems: "flex-start",
   },
   letter: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 26,
     fontWeight: "800",
     lineHeight: 30,
@@ -66,11 +66,11 @@ const styles = StyleSheet.create({
     height: 8,
     marginTop: 2,
     marginLeft: 2,
-    backgroundColor: colors.teal,
+    backgroundColor: paddockColors.teal,
   },
   title: {
     flex: 1,
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 18,
     fontWeight: "700",
   },
@@ -78,12 +78,12 @@ const styles = StyleSheet.create({
     minHeight: 40,
     paddingHorizontal: 14,
     borderRadius: 20,
-    backgroundColor: colors.navy,
+    backgroundColor: paddockColors.navy,
     alignItems: "center",
     justifyContent: "center",
   },
   chipLabel: {
-    color: colors.white,
+    color: paddockColors.white,
     fontSize: 15,
     fontWeight: "700",
   },

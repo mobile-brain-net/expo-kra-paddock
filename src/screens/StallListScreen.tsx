@@ -2,12 +2,12 @@ import { ScrollView, StyleSheet, Text, View } from "react-native";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import type { PaddockStackParamList } from "../navigation/types";
+import type { PaddockStackParamList } from "../navigation/paddockTypes";
 import { PaddockHeader } from "../paddock/PaddockHeader";
 import { StallDoorChip } from "../paddock/StallDoorChip";
 import { stallCountLine } from "../paddock/stallCountLine";
 import { usePaddockStall } from "../paddock/usePaddockStall";
-import { colors } from "../theme";
+import { paddockColors } from "../theme/paddockTheme";
 
 type Props = NativeStackScreenProps<PaddockStackParamList, "StallList">;
 
@@ -47,10 +47,10 @@ export function StallListScreen({ navigation }: Props) {
 const styles = StyleSheet.create({
   screen: {
     flex: 1,
-    backgroundColor: colors.field,
+    backgroundColor: paddockColors.field,
   },
   count: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 22,
     fontWeight: "700",
     paddingHorizontal: 20,
@@ -69,18 +69,18 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   label: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 20,
     fontWeight: "700",
   },
   state: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 16,
     marginTop: 2,
   },
   rail: {
     marginTop: 8,
     height: 10,
-    backgroundColor: colors.navy,
+    backgroundColor: paddockColors.navy,
   },
 });

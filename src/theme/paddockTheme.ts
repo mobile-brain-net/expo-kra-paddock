@@ -1,0 +1,1 @@
+export { paddockColors } from "./paddockColors";

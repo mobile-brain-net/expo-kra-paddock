@@ -2,12 +2,12 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import type { PaddockStackParamList } from "../navigation/types";
+import type { PaddockStackParamList } from "../navigation/paddockTypes";
 import { PaddockDoors } from "../paddock/PaddockDoors";
 import { PaddockHeader } from "../paddock/PaddockHeader";
 import { stallCountLine } from "../paddock/stallCountLine";
 import { usePaddockStall } from "../paddock/usePaddockStall";
-import { colors } from "../theme";
+import { paddockColors } from "../theme/paddockTheme";
 
 type Props = NativeStackScreenProps<PaddockStackParamList, "Rail">;
 
@@ -69,10 +69,10 @@ export function PaddockRailScreen({ navigation }: Props) {
 const styles = StyleSheet.create({
   screen: {
     flex: 1,
-    backgroundColor: colors.field,
+    backgroundColor: paddockColors.field,
   },
   count: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 22,
     fontWeight: "700",
     paddingHorizontal: 20,
@@ -91,28 +91,28 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
   },
   markButton: {
-    backgroundColor: colors.navy,
+    backgroundColor: paddockColors.navy,
   },
   clearButton: {
-    backgroundColor: colors.teal,
+    backgroundColor: paddockColors.teal,
   },
   markLabel: {
-    color: colors.white,
+    color: paddockColors.white,
     fontSize: 17,
     fontWeight: "700",
   },
   clearLabel: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 17,
     fontWeight: "700",
   },
   pageButton: {
-    backgroundColor: colors.white,
+    backgroundColor: paddockColors.white,
     borderWidth: 1.5,
-    borderColor: colors.navy,
+    borderColor: paddockColors.navy,
   },
   pageLabel: {
-    color: colors.navy,
+    color: paddockColors.navy,
     fontSize: 17,
     fontWeight: "700",
   },

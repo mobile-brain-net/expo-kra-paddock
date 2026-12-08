@@ -1,6 +1,6 @@
 import { StyleSheet, View } from "react-native";
 
-import { colors } from "../theme";
+import { paddockColors } from "../theme/paddockTheme";
 import type { StallMark } from "./paddockTypes";
 
 type Props = {
@@ -28,18 +28,18 @@ const styles = StyleSheet.create({
     width: 52,
     height: 78,
     borderWidth: 4,
-    borderColor: colors.navy,
+    borderColor: paddockColors.navy,
     overflow: "hidden",
   },
   open: {
-    backgroundColor: colors.opening,
+    backgroundColor: paddockColors.opening,
   },
   shut: {
-    backgroundColor: colors.navy,
+    backgroundColor: paddockColors.navy,
   },
   beam: {
     height: 6,
-    backgroundColor: colors.navy,
+    backgroundColor: paddockColors.navy,
   },
   latch: {
     position: "absolute",
@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
     right: 6,
     width: 10,
     height: 10,
-    backgroundColor: colors.teal,
+    backgroundColor: paddockColors.teal,
   },
   splitOpen: {
     position: "absolute",
@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
     left: 4,
     right: 4,
     height: 3,
-    backgroundColor: colors.navy,
+    backgroundColor: paddockColors.navy,
   },
   splitShut: {
     position: "absolute",
@@ -63,7 +63,7 @@ const styles = StyleSheet.create({
     left: 4,
     right: 4,
     height: 3,
-    backgroundColor: colors.field,
+    backgroundColor: paddockColors.field,
   },
   sill: {
     position: "absolute",
@@ -71,6 +71,6 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     height: 6,
-    backgroundColor: colors.navy,
+    backgroundColor: paddockColors.navy,
   },
 });

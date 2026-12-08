@@ -2,8 +2,8 @@ import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { StyleSheet, View } from "react-native";
 import { WebView } from "react-native-webview";
 
-import type { PaddockStackParamList } from "../navigation/types";
-import { colors } from "../theme";
+import type { PaddockStackParamList } from "../navigation/paddockTypes";
+import { paddockColors } from "../theme/paddockTheme";
 import { PaddockHeader } from "../paddock/PaddockHeader";
 import { renderPaddockPage } from "../paddock/renderPaddockPage";
 import { usePaddockStall } from "../paddock/usePaddockStall";
@@ -34,10 +34,10 @@ export function PaddockPageScreen({ navigation }: Props) {
 const styles = StyleSheet.create({
   screen: {
     flex: 1,
-    backgroundColor: colors.field,
+    backgroundColor: paddockColors.field,
   },
   page: {
     flex: 1,
-    backgroundColor: colors.field,
+    backgroundColor: paddockColors.field,
   },
 });
