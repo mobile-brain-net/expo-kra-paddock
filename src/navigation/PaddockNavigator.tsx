@@ -2,6 +2,7 @@ import { DefaultTheme, NavigationContainer, type Theme } from "@react-navigation
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 
 import { PaddockStallProvider } from "../paddock/usePaddockStall";
+import { PaddockPageScreen } from "../screens/PaddockPageScreen";
 import { PaddockRailScreen } from "../screens/PaddockRailScreen";
 import { StallListScreen } from "../screens/StallListScreen";
 import { colors } from "../theme";
@@ -35,6 +36,7 @@ export function PaddockNavigator() {
         >
           <Stack.Screen name="Rail" component={PaddockRailScreen} />
           <Stack.Screen name="StallList" component={StallListScreen} />
+          <Stack.Screen name="PaddockPage" component={PaddockPageScreen} />
         </Stack.Navigator>
       </NavigationContainer>
     </PaddockStallProvider>

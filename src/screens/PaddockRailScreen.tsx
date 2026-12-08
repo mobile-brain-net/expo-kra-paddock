@@ -53,6 +53,14 @@ export function PaddockRailScreen({ navigation }: Props) {
         >
           <Text style={styles.clearLabel}>Clear the last mark</Text>
         </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Open the stalls"
+          onPress={() => navigation.navigate("PaddockPage")}
+          style={({ pressed }) => [styles.button, styles.pageButton, pressed && styles.pressed]}
+        >
+          <Text style={styles.pageLabel}>Open the stalls</Text>
+        </Pressable>
       </View>
     </View>
   );
@@ -94,6 +102,16 @@ const styles = StyleSheet.create({
     fontWeight: "700",
   },
   clearLabel: {
+    color: colors.navy,
+    fontSize: 17,
+    fontWeight: "700",
+  },
+  pageButton: {
+    backgroundColor: colors.white,
+    borderWidth: 1.5,
+    borderColor: colors.navy,
+  },
+  pageLabel: {
     color: colors.navy,
     fontSize: 17,
     fontWeight: "700",
