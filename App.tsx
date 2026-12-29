@@ -61,7 +61,7 @@ export default function App() {
     );
   }
 
-  if (keitStatus !== "quiet") {
+  if (keitStatus === "checking" || keitStatus !== "quiet") {
     return (
       <GestureHandlerRootView style={styles.root}>
         <SafeAreaProvider>
